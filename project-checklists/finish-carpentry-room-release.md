@@ -2,6 +2,8 @@
 
 [All worksheets](../README.md) · Factory — Custom Woodwork · 18 December 2026
 
+Read the full Factory guide — [Which Rooms Are Ready for Finish Carpentry?](https://factorywoodwork.ca/insights/finish-carpentry-room-release)
+
 Mark partial room releases and trim transitions on a floor plan before scheduling finish carpentry.
 
 ## Before the coordination meeting

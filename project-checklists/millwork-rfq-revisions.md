@@ -2,6 +2,8 @@
 
 [All worksheets](../README.md) · Factory — Custom Woodwork · 18 December 2026
 
+Read the full Factory guide — [How to Issue a Millwork RFQ When Drawings Keep Changing](https://factorywoodwork.ca/insights/millwork-rfq-revisions)
+
 Track drawing changes, finish options and tender clarifications in a millwork RFQ with a sample issue list.
 
 ## Before the coordination meeting

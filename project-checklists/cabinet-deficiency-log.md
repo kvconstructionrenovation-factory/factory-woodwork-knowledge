@@ -2,6 +2,8 @@
 
 [All worksheets](../README.md) · Factory — Custom Woodwork · 18 December 2026
 
+Read the full Factory guide — [Tracking Cabinet Deficiencies Across Multiple Suites](https://factorywoodwork.ca/insights/cabinet-deficiency-log)
+
 Use suite and cabinet IDs to trace replacement parts from first report to site verification.
 
 ## Before the coordination meeting

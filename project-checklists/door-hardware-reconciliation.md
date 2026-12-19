@@ -2,6 +2,8 @@
 
 [All worksheets](../README.md) · Factory — Custom Woodwork · 18 December 2026
 
+Read the full Factory guide — [How to Check Door Hardware Deliveries Against Opening IDs](https://factorywoodwork.ca/insights/door-hardware-reconciliation)
+
 Reconcile packages to opening IDs and resolve missing or duplicate hardware before distribution.
 
 ## Before the coordination meeting

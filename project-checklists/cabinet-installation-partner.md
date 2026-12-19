@@ -2,6 +2,8 @@
 
 [All worksheets](../README.md) · Factory — Custom Woodwork · 18 December 2026
 
+Read the full Factory guide — [Choosing a Calgary Installation Partner for Your Cabinet Shop](https://factorywoodwork.ca/insights/cabinet-installation-partner)
+
 Use a sample kitchen to agree on receiving, field decisions and return visits with a Calgary cabinet installer.
 
 ## Before the coordination meeting
