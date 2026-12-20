@@ -31,3 +31,5 @@ Mark partial room releases and trim transitions on a floor plan before schedulin
 Before booking a return, confirm that the decision is recorded and access is available.
 
 Send a marked floor plan, trim schedule and proposed room sequence for a finish carpentry estimate. [Finish Carpentry Packages](https://factorywoodwork.ca/capabilities/doors-and-trim) · [Send your scope](https://factorywoodwork.ca/send-us-your-scope) · [Related reading](https://factorywoodwork.ca/insights/compare-finish-carpentry-quotes)
+
+Residential example — [preparing rooms for built-ins and trim](../case-studies/residential-built-ins-and-finish-carpentry.md).

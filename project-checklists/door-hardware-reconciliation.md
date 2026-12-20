@@ -31,3 +31,5 @@ Reconcile packages to opening IDs and resolve missing or duplicate hardware befo
 Update the log when the corrected set is verified.
 
 Include the opening list, hardware sets and supply responsibilities in your installation enquiry. [Finish Carpentry Packages](https://factorywoodwork.ca/capabilities/doors-and-trim) · [Send your scope](https://factorywoodwork.ca/send-us-your-scope) · [Related reading](https://factorywoodwork.ca/insights/interior-door-schedule-example)
+
+Residential example — [checking a mixed door schedule](../case-studies/residential-doors-trim-and-architectural-millwork.md).

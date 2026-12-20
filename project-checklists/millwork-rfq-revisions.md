@@ -31,3 +31,5 @@ Track drawing changes, finish options and tender clarifications in a millwork RF
 Keep superseded files outside the active tender folder.
 
 Share the current drawing index, marked elevations and tender deadline for a millwork review. [Custom Millwork & Fabrication](https://factorywoodwork.ca/capabilities/custom-millwork) · [Send your scope](https://factorywoodwork.ca/send-us-your-scope) · [Related reading](https://factorywoodwork.ca/insights/mudroom-built-in-specifications)
+
+Residential example — [separating trim and millwork quantities](../case-studies/residential-doors-trim-and-architectural-millwork.md).

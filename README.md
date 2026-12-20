@@ -10,6 +10,13 @@
 - [How to Check Door Hardware Deliveries Against Opening IDs](project-checklists/door-hardware-reconciliation.md)
 - [Closing Cabinet Deficiencies Across Repeated Suites](project-checklists/cabinet-deficiency-log.md)
 
+## Residential Finish Carpentry Case Studies
+
+- [01 · Residential Built-ins & Finish Carpentry](case-studies/residential-built-ins-and-finish-carpentry.md) — plan room releases around built-ins and trim.
+- [02 · Residential Doors, Trim & Architectural Millwork](case-studies/residential-doors-trim-and-architectural-millwork.md) — reconcile openings, trim quantities and hardware before tender.
+
+Compare both homes on [Factory Projects](https://factorywoodwork.ca/projects). Each timeline covers the complete installation under the stated site conditions.
+
 ## Work with Factory
 
 [Review our services](https://factorywoodwork.ca/services) or [send your scope](https://factorywoodwork.ca/send-us-your-scope). Include the project location, drawing revision, scope boundaries and bid deadline. Keep project records private. Do not post drawings, photographs or contact details in issues.

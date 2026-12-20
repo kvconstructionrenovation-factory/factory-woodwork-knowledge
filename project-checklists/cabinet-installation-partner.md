@@ -31,3 +31,5 @@ Use a sample kitchen to agree on receiving, field decisions and return visits wi
 Agree who tells the builder if the installation sequence changes.
 
 Send a representative layout, delivery plan and division of labour to discuss installation-only work. [Cabinetry & Installation](https://factorywoodwork.ca/capabilities/cabinetry) · [Send your scope](https://factorywoodwork.ca/send-us-your-scope) · [Related reading](https://factorywoodwork.ca/insights/builder-supplied-cabinet-installation-checklist)
+
+Residential example — [coordinating supplied built-ins](../case-studies/residential-built-ins-and-finish-carpentry.md).

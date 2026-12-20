@@ -31,3 +31,5 @@ Use suite and cabinet IDs to trace replacement parts from first report to site v
 Ask the designated reviewer to close each line after checking the agreed result.
 
 For a phased installation enquiry, share the unit mix, typical layouts and proposed turnover sequence. [Cabinetry & Installation](https://factorywoodwork.ca/capabilities/cabinetry) · [Send your scope](https://factorywoodwork.ca/send-us-your-scope) · [Related reading](https://factorywoodwork.ca/insights/cabinet-installation-before-countertop-templating)
+
+Residential example — [tracking built-in items by room](../case-studies/residential-built-ins-and-finish-carpentry.md).
